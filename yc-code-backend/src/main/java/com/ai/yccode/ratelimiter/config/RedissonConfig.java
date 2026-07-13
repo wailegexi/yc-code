@@ -1,4 +1,4 @@
-package com.ai.yccode.ratelimter.config;
+package com.ai.yccode.ratelimiter.config;
 
 import org.redisson.Redisson;
 import org.redisson.api.RedissonClient;

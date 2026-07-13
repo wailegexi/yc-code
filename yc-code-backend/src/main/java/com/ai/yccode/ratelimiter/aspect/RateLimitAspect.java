@@ -1,9 +1,9 @@
-package com.ai.yccode.ratelimter.aspect;
+package com.ai.yccode.ratelimiter.aspect;
 
 import com.ai.yccode.exception.BusinessException;
 import com.ai.yccode.exception.ErrorCode;
 import com.ai.yccode.model.entity.User;
-import com.ai.yccode.ratelimter.annotation.RateLimit;
+import com.ai.yccode.ratelimiter.annotation.RateLimit;
 import com.ai.yccode.service.UserService;
 import jakarta.annotation.Resource;
 import jakarta.servlet.http.HttpServletRequest;

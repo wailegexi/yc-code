@@ -1,4 +1,4 @@
-package com.ai.yccode.ratelimter.enums;
+package com.ai.yccode.ratelimiter.enums;
 
 public enum RateLimitType {
     

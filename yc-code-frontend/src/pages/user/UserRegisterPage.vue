@@ -3,6 +3,9 @@
     <h2 class="title">歪了个西 AI 应用生成 - 用户注册</h2>
     <div class="desc">不写一行代码，生成完整应用</div>
     <a-form :model="formState" name="basic" autocomplete="off" @finish="handleSubmit">
+      <a-form-item name="userName" :rules="[{ required: true, message: '请输入用户名' }]">
+        <a-input v-model:value="formState.userName" placeholder="请输入用户名" />
+      </a-form-item>
       <a-form-item name="userAccount" :rules="[{ required: true, message: '请输入账号' },{ min: 4, message: '账号长度不能小于 4 位' },]">
         <a-input v-model:value="formState.userAccount" placeholder="请输入账号" />
       </a-form-item>
@@ -45,6 +48,7 @@ import { reactive } from 'vue'
 const router = useRouter()
 
 const formState = reactive<API.UserRegisterRequest>({
+  userName:'',
   userAccount: '',
   userPassword: '',
   checkPassword: '',

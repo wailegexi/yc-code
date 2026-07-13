@@ -5,7 +5,7 @@
       <a-col flex="200px">
         <RouterLink to="/">
           <div class="header-left">
-            <img class="logo" src="@/assets/logo-ai-studio.svg" alt="YC Code Studio" />
+            <img class="logo" src="@/assets/logo-ai.svg" alt="YC Code Studio" />
             <h1 class="site-title">应用生成</h1>
           </div>
         </RouterLink>

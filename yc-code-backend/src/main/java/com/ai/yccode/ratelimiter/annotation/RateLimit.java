@@ -1,6 +1,6 @@
-package com.ai.yccode.ratelimter.annotation;
+package com.ai.yccode.ratelimiter.annotation;
 
-import com.ai.yccode.ratelimter.enums.RateLimitType;
+import com.ai.yccode.ratelimiter.enums.RateLimitType;
 
 import java.lang.annotation.ElementType;
 import java.lang.annotation.Retention;
